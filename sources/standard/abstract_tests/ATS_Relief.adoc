@@ -1,5 +1,15 @@
 === Conformance Class Relief
 
+[[conf_relief]]
+[conformance_class]
+====
+[%metadata]
+target:: http://www.opengis.net/spec/CityGML-1/3.0/req/req-class-relief
+conformance-test:: /ats/relief/classes
+conformance-test:: /ats/relief/ade/use
+====
+
+
 include::Relief/ATS_Relief_Classes.adoc[]
 
 include::Relief/ATS_Relief_ADE_Use.adoc[]

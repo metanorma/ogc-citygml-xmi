@@ -1,5 +1,16 @@
 === Conformance Class Building
 
+[[conf_building]]
+[conformance_class]
+====
+[%metadata]
+target:: http://www.opengis.net/spec/CityGML-1/3.0/req/req-class-building
+conformance-test:: /ats/building/classes
+conformance-test:: /ats/building/boundaries
+conformance-test:: /ats/building/ade/use
+====
+
+
 include::Building/ATS_Building_Classes.adoc[]
 
 include::Building/ATS_Building_Boundaries.adoc[]

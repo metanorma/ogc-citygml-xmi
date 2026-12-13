@@ -72,7 +72,10 @@ external_classes:
   Io_identifiedobjectbase: "_io_identifiedobjectbase"
   Length: "_length"
   Measure: "_measure"
-  MeasureOrNilReasonList: "measureornilreasonlist"
+  # The two Building attributes storeyHeightsAboveGround / storeyHeightsBelowGround
+  # reference MeasureOrNilReasonList through an EAStub (EAID_9D4101CB_...), which
+  # has no generated definition section; map the type to the class definition itself.
+  MeasureOrNilReasonList: "section-EAID_2EA991C5_0D33_4bd2_AC90_CA5338E57948"
   number: "_number"
   Number: "_number"
   point: "_point"

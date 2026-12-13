@@ -1,6 +1,10 @@
 [[ats_landuse_classes]]
-[abstract_test,label="/ats/landuse/classes",subject='<<req_landuse_classes,/req/landuse/classes>>']
+[abstract_test]
 ====
+[%metadata]
+identifier:: /ats/landuse/classes
+target:: /req/landuse/classes
+
 [.component,class=test-purpose]
 --
 To validate that the Implementation Specification correctly implements the UML Classes defined in the Conceptual Model.

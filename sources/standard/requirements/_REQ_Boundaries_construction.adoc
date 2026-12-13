@@ -1,7 +1,10 @@
 The implementation of this Module is further constrained by the following spatial boundary requirement:
 
 [[req_construction_boundaries]]
-[requirement,type="general",label="/req/construction/boundaries"]
+[requirement,type="general"]
 ====
+[%metadata]
+identifier:: /req/construction/boundaries
+
 <<construction-boundaries-table>> lists the surfaces that are allowed as thematic surface boundaries of the space classes defined in the Construction module. An Implementation Specification SHALL only support the boundaries described in <<construction-boundaries-table>>
 ====

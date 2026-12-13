@@ -1,8 +1,11 @@
 The following requirement defines the rules governing implementation of the CityGML Bridge Module as an Implementation Specification.
 
 [[req_bridge_classes]]
-[requirement,type="general",label="/req/bridge/classes"]
+[requirement,type="general"]
 ====
+[%metadata]
+identifier:: /req/bridge/classes
+
 For each UML class defined or referenced in the Bridge Package:
 
 [.component,class=part]

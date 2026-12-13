@@ -1,6 +1,9 @@
 [[req_ade_uml]]
-[requirement,type="general",label="/req/ade/uml"]
+[requirement,type="general"]
 ====
+[%metadata]
+identifier:: /req/ade/uml
+
 An ADE SHALL be defined as conceptual model in UML in accordance with the conceptual modelling framework of the ISO 19100 series of International Standards
 
 [.component,class=part]

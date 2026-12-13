@@ -1,6 +1,10 @@
 [[ats_waterbody_boundaries]]
-[abstract_test,label="/ats/waterbody/boundaries",subject='<<req_waterbody_boundaries,/req/waterbody/boundaries>>']
+[abstract_test]
 ====
+[%metadata]
+identifier:: /ats/waterbody/boundaries
+target:: /req/waterbody/boundaries
+
 [.component,class=test-purpose]
 --
 To validate that the Implementation Specification does not specify boundaries except as defined in the Conceptual Model.

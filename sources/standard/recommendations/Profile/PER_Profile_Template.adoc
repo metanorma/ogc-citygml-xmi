@@ -1,6 +1,9 @@
 [[per_Profile_template]]
-[.permission,label="/per/Profile/template"]
+[.permission]
 ====
+[%metadata]
+identifier:: /per/Profile/template
+
 For each UML class defined or referenced in the Core Package:
 
 [.component,class=part]

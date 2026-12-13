@@ -1,6 +1,9 @@
 [[rec_ade_elements]]
-[.recommendation,label="/rec/ade/elements"]
+[.recommendation]
 ====
+[%metadata]
+identifier:: /rec/ade/elements
+
 ADEs typically extend CityGML by defining new feature types together with additional content such as object types, data types, code lists, and enumerations.
 
 [.component,class=part]

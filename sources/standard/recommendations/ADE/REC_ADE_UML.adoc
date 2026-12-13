@@ -1,6 +1,9 @@
 [[rec_ade_uml]]
-[.recommendation,label="/rec/ade/uml"]
+[.recommendation]
 ====
+[%metadata]
+identifier:: /rec/ade/uml
+
 In addition to meeting the requirements for a CityGML ADE, an ADE should:
 
 [.component,class=part]

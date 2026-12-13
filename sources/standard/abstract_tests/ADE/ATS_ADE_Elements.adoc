@@ -1,6 +1,10 @@
 [[ats_ade_elements]]
-[abstract_test,label="/ats/ade/elements",subject='<<req_ade_elements,/req/ade/elements>>']
+[abstract_test]
 ====
+[%metadata]
+identifier:: /ats/ade/elements
+target:: /req/ade/elements
+
 [.component,class=test-purpose]
 --
 To validate that Application Domain Extension s (ADE) to the CityGML Conceptual Model are implemented correctly.

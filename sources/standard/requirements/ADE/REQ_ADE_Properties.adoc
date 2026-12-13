@@ -1,6 +1,9 @@
 [[req_ade_properties]]
-[requirement,type="general",label="/req/ade/properties"]
+[requirement,type="general"]
 ====
+[%metadata]
+identifier:: /req/ade/properties
+
 Every Feature Type includes an extension property (hook) of type “ADEOf<FeatureTypeName>” where <FeatureTypeName> is the name of that Feature Type. To add an extension property to a Feature Type:
 
 [.component,class=part]

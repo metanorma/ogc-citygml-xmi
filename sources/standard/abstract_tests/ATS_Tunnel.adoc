@@ -1,5 +1,16 @@
 === Conformance Class Tunnel
 
+[[conf_tunnel]]
+[conformance_class]
+====
+[%metadata]
+target:: http://www.opengis.net/spec/CityGML-1/3.0/req/req-class-tunnel
+conformance-test:: /ats/tunnel/classes
+conformance-test:: /ats/tunnel/boundaries
+conformance-test:: /ats/tunnel/ade/use
+====
+
+
 include::Tunnel/ATS_Tunnel_Classes.adoc[]
 
 include::Tunnel/ATS_Tunnel_Boundaries.adoc[]

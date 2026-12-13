@@ -1,7 +1,10 @@
 The use of extension capabilities by Appearance elements is constrained by the following requirement:
 
 [[req_appearance_ade_use]]
-[requirement,type="general",label="/req/appearance/ade/use"]
+[requirement,type="general"]
 ====
+[%metadata]
+identifier:: /req/appearance/ade/use
+
 ADE element and property extensions SHALL NOT be used unless conformance with the ADE Requirements Class can be demonstrated.
 ====

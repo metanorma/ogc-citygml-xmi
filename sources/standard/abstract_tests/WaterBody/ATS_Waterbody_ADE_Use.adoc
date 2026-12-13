@@ -1,6 +1,10 @@
 [[ats_waterbody_ade_use]]
-[abstract_test,label="/ats/waterbody/ade/use",subject='<<req_waterbody_ade_use,/req/waterbody/ade_use>>']
+[abstract_test]
 ====
+[%metadata]
+identifier:: /ats/waterbody/ade/use
+target:: /req/waterbody/ade/use
+
 [.component,class=test-purpose]
 --
 To validate that Application Data Extensions are not used unless conformance with the ADE Requirements Class can be demonstrated.

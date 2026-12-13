@@ -1,8 +1,11 @@
 The following requirement defines the rules governing implementation of the CityGML Tunnel Module as an Implementation Specification.
 
 [[req_tunnel_classes]]
-[requirement,type="general",label="/req/tunnel/classes"]
+[requirement,type="general"]
 ====
+[%metadata]
+identifier:: /req/tunnel/classes
+
 For each UML class defined or referenced in the Tunnel Package:
 
 [.component,class=part]

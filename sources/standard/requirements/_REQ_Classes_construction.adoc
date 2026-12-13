@@ -1,8 +1,11 @@
 The following requirement defines the rules governing implementation of the CityGML Construction Module as an Implementation Specification.
 
 [[req_construction_classes]]
-[requirement,type="general",label="/req/construction/classes"]
+[requirement,type="general"]
 ====
+[%metadata]
+identifier:: /req/construction/classes
+
 For each UML class defined or referenced in the Construction Package:
 
 [.component,class=part]

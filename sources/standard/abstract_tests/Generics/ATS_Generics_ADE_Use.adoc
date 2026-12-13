@@ -1,6 +1,10 @@
 [[ats_generics_ade_use]]
-[abstract_test,label="/ats/generics/ade/use",subject='<<req_generics_ade_use,/req/generics/ade_use>>']
+[abstract_test]
 ====
+[%metadata]
+identifier:: /ats/generics/ade/use
+target:: /req/generics/ade/use
+
 [.component,class=test-purpose]
 --
 To validate that Application Data Extensions are not used unless conformance with the ADE Requirements Class can be demonstrated.

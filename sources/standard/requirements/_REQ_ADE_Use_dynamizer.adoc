@@ -1,7 +1,10 @@
 The use of extension capabilities by Dynamizer elements is constrained by the following requirement:
 
 [[req_dynamizer_ade_use]]
-[requirement,type="general",label="/req/dynamizer/ade/use"]
+[requirement,type="general"]
 ====
+[%metadata]
+identifier:: /req/dynamizer/ade/use
+
 ADE element and property extensions SHALL NOT be used unless conformance with the ADE Requirements Class can be demonstrated.
 ====

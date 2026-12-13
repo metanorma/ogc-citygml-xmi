@@ -1,6 +1,10 @@
 [[ats_dynamizer_classes]]
-[abstract_test,label="/ats/dynamizer/classes",subject='<<req_dynamizer_classes,/req/dynamizer/classes>>']
+[abstract_test]
 ====
+[%metadata]
+identifier:: /ats/dynamizer/classes
+target:: /req/dynamizer/classes
+
 [.component,class=test-purpose]
 --
 To validate that the Implementation Specification correctly implements the UML Classes defined in the Conceptual Model.

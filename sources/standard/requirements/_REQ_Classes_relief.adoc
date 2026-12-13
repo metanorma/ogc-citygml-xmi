@@ -1,8 +1,11 @@
 The following requirement defines the rules governing implementation of the CityGML Relief Module as an Implementation Specification.
 
 [[req_relief_classes]]
-[requirement,type="general",label="/req/relief/classes"]
+[requirement,type="general"]
 ====
+[%metadata]
+identifier:: /req/relief/classes
+
 For each UML class defined or referenced in the Relief Package:
 
 [.component,class=part]
