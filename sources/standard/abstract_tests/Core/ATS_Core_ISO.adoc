@@ -2,8 +2,8 @@
 [abstract_test]
 ====
 [%metadata]
-label:: /ats/core/isorestrictions
-subject:: <<req_Core_iso-restrictions,/req/core/isorestrictions>>
+identifier:: /ats/core/isorestrictions
+target:: /req/core/isorestrictions
 
 [.component,class=test-purpose]
 --

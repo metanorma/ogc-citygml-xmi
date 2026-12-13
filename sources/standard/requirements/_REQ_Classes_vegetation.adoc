@@ -1,8 +1,11 @@
 The following requirement defines the rules governing implementation of the CityGML Vegetation Module as an Implementation Specification.
 
 [[req_vegetation_classes]]
-[requirement,type="general",label="/req/vegetation/classes"]
+[requirement,type="general"]
 ====
+[%metadata]
+identifier:: /req/vegetation/classes
+
 For each UML class defined or referenced in the Vegetation Package:
 
 [.component,class=part]

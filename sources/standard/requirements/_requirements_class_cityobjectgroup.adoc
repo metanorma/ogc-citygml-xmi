@@ -1,5 +1,12 @@
 [[rc_cityobjectgroup]]
-[requirement,type="class",label="http://www.opengis.net/spec/CityGML-1/3.0/req/req-class-cityobjectgroup",subject="Implementation Specification"]
+[requirement,type="class"]
 ====
-inherit:[<<rc_core,/req/req-class-core>>]
+[%metadata]
+identifier:: http://www.opengis.net/spec/CityGML-1/3.0/req/req-class-cityobjectgroup
+subject:: Implementation Specification
+requirement:: /req/cityobjectgroup/classes
+requirement:: /req/cityobjectgroup/boundaries
+requirement:: /req/cityobjectgroup/ade/use
+
+inherit:[http://www.opengis.net/spec/CityGML-1/3.0/req/req-class-core]
 ====

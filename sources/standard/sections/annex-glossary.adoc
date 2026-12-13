@@ -145,6 +145,7 @@ The following concepts from the ISO TC211 Harmonized UML model are referenced by
 
 ==== Area
 
+[[_area]]
 The measure of the physical extent of any topologically 2-D geometric object. Usually measured in "square" units of length.
 
 [.source]
@@ -153,6 +154,7 @@ The measure of the physical extent of any topologically 2-D geometric object. Us
 
 ==== Boolean
 
+[[_boolean]]
 Boolean is the mathematical datatype associated with two-valued logic
 
 [.source]
@@ -168,6 +170,7 @@ A mathematical operation on coordinates that transforms or converts coordinates 
 
 ==== Character
 
+[[_character]]
 A symbol from a standard character-set.
 
 [.source]
@@ -176,6 +179,7 @@ A symbol from a standard character-set.
 
 ==== CharacterString
 
+[[_characterstring]]
 CharacterString is a family of datatypes which represent strings of symbols from standard character-sets.
 
 [.source]
@@ -231,6 +235,7 @@ A subclass of CV_Coverage that relates the grid coordinates to an external coord
 
 ==== Date
 
+[[_date]]
 Date gives values for year, month and day. Representation of Date is specified in ISO 8601. Principles for date and time are further discussed in ISO 19108.
 
 [.source]
@@ -239,6 +244,7 @@ Date gives values for year, month and day. Representation of Date is specified i
 
 ==== DateTime
 
+[[_datetime]]
 A DateTime is a combination of a date and a time types. Representation of DateTime is specified in ISO 8601. Principles for date and time are further discussed in ISO 19108.
 
 [.source]
@@ -255,6 +261,7 @@ Used as a type for returning distances and possibly lengths.
 
 ==== EngineeringCRS
 
+[[_engineeringcrs]]
 A contextually local coordinate reference system which can be divided into two broad categories:
 
 . earth-fixed systems applied to engineering activities on or near the surface of the earth;
@@ -274,6 +281,7 @@ metaclass that is instantiated as classes that represent individual feature type
 
 ==== GenericName
 
+[[_genericname]]
 GenericName is the abstract class for all names in a NameSpace. Each instance of a GenericName is either a LocalName or a ScopedName.
 
 [.source]
@@ -362,6 +370,7 @@ The abstract root class of the geometric primitives. Its main purpose is to defi
 
 ==== Integer
 
+[[_integer]]
 An exact integer value, with no fractional part.
 
 [.source]
@@ -385,6 +394,7 @@ Supplementary identification and remarks information for a CRS or CRS-related ob
 
 ==== Length
 
+[[_length]]
 The measure of distance as an integral, i.e., the limit of an infinite sum of distances between points on a curve.
 
 [.source]
@@ -393,6 +403,7 @@ The measure of distance as an integral, i.e., the limit of an infinite sum of di
 
 ==== Measure
 
+[[_measure]]
 The result from performing the act or process of ascertaining the extent, dimensions, or quantity of some entity.
 
 [.source]
@@ -417,6 +428,7 @@ GM_Point is the basic data type for a geometric object consisting of one and onl
 
 ==== Real
 
+[[_real]]
 The common binary Real finite implementation using base 2.
 
 [.source]
@@ -433,6 +445,7 @@ Description of a spatial and temporal reference system used by a dataset.
 
 ==== ScopedName
 
+[[_scopedname]]
 ScopedName is a composite of a LocalName for locating another NameSpace and a GenericName valid in that NameSpace. ScopedName contains a LocalName as head and a GenericName, which might be a LocalName or a ScopedName, as tail.
 
 [.source]
@@ -457,6 +470,7 @@ Time is the designation of an instant on a selected time scale, astronomical or 
 
 ==== TM_Duration
 
+[[_tm_duration]]
 A data type to be used for describing length or distance in the temporal dimension.
 
 [.source]
@@ -473,6 +487,7 @@ The position of a TM_Instant relative to a TM_ReferenceSystem.
 
 ==== UnitOfMeasure
 
+[[_unitofmeasure]]
 Any of the systems devised to measure some physical quantity such distance or area or a system devised to measure such things as the passage of time.
 
 [.source]
@@ -481,6 +496,7 @@ Any of the systems devised to measure some physical quantity such distance or ar
 
 ==== URI
 
+[[_uri]]
 Uniform Resource Identifier (URI), is a compact string of characters used to identify or name a resource
 
 [.source]
@@ -489,6 +505,7 @@ Uniform Resource Identifier (URI), is a compact string of characters used to ide
 
 ==== Volume
 
+[[_volume]]
 Volume is the measure of the physical space of any 3-D geometric object.
 
 [.source]

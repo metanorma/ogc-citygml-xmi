@@ -1,6 +1,10 @@
 [[ats_dynamizer_ade_use]]
-[abstract_test,label="/ats/dynamizer/ade/use",subject='<<req_dynamizer_ade_use,/req/dynamizer/ade_use>>']
+[abstract_test]
 ====
+[%metadata]
+identifier:: /ats/dynamizer/ade/use
+target:: /req/dynamizer/ade/use
+
 [.component,class=test-purpose]
 --
 To validate that Application Data Extensions are not used unless conformance with the ADE Requirements Class can be demonstrated.

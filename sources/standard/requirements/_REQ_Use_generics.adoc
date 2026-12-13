@@ -1,7 +1,10 @@
 The decision of whether or not to use Generics is constrained by the following requirement:
 
 [[req_generics_use]]
-[requirement,type="general",label="/req/generics/use"]
+[requirement,type="general"]
 ====
+[%metadata]
+identifier:: /req/generics/use
+
 Generic objects and attributes SHALL only be used if a more specific feature class or attribute is not available from the CityGML conceptual model.
 ====

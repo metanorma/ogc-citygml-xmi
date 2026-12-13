@@ -1,6 +1,10 @@
 [[ats_generics_use]]
-[abstract_test,label="/ats/generics/use",subject='<<req_generics_use,/req/generics/use>>']
+[abstract_test]
 ====
+[%metadata]
+identifier:: /ats/generics/use
+target:: /req/generics/use
+
 [.component,class=test-purpose]
 --
 To validate that Generics are not used in a way that duplicates or conflicts with feature classes or attributes defined in the Conceptual Model..

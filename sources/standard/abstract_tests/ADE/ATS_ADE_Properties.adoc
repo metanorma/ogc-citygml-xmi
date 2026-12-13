@@ -1,6 +1,10 @@
 [[ats_ade_properties]]
-[abstract_test,label="/ats/ade/properties",subject='<<req_ade_properties,/req/ade/properties>>']
+[abstract_test]
 ====
+[%metadata]
+identifier:: /ats/ade/properties
+target:: /req/ade/properties
+
 [.component,class=test-purpose]
 --
 To validate that Application Domain Extensions (ADE) to the CityGML Conceptual Model implement extension properties correctly.

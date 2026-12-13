@@ -1,8 +1,11 @@
 The following requirement defines the rules governing implementation of the CityGML City Furniture Module as an Implementation Specification.
 
 [[req_cityfurniture_classes]]
-[requirement,type="general",label="/req/cityfurniture/classes"]
+[requirement,type="general"]
 ====
+[%metadata]
+identifier:: /req/cityfurniture/classes
+
 For each UML class defined or referenced in the CityFurniture Package:
 
 [.component,class=part]

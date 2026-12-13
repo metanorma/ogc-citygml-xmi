@@ -1,6 +1,10 @@
 [[ats_cityobjectgroup_boundaries]]
-[abstract_test,label="/ats/cityobjectgroup/boundaries",subject='<<req_cityobjectgroup_boundaries,/req/cityobjectgroup/boundaries>>']
+[abstract_test]
 ====
+[%metadata]
+identifier:: /ats/cityobjectgroup/boundaries
+target:: /req/cityobjectgroup/boundaries
+
 [.component,class=test-purpose]
 --
 To validate that the Implementation Specification does not specify boundaries except as defined in the Conceptual Model.

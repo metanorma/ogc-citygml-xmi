@@ -1,8 +1,11 @@
 The following requirement defines the rules governing implementation of the CityGML Landuse Module as an Implementation Specification.
 
 [[req_landuse_classes]]
-[requirement,type="general",label="/req/landuse/classes"]
+[requirement,type="general"]
 ====
+[%metadata]
+identifier:: /req/landuse/classes
+
 For each UML class defined or referenced in the LandUse Package:
 
 [.component,class=part]

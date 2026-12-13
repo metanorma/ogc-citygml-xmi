@@ -1,5 +1,15 @@
 === Conformance Class Dynamizer
 
+[[conf_dynamizer]]
+[conformance_class]
+====
+[%metadata]
+target:: http://www.opengis.net/spec/CityGML-1/3.0/req/req-class-dynamizer
+conformance-test:: /ats/dynamizer/classes
+conformance-test:: /ats/dynamizer/ade/use
+====
+
+
 include::Dynamizer/ATS_Dynamizer_Classes.adoc[]
 
 include::Dynamizer/ATS_Dynamizer_ADE_Use.adoc[]

@@ -78,7 +78,7 @@ h|Stereotype: | None
 [cols="15a,20a,60a",options="header"]
 |===
 | Attribute | Value type and multiplicity | Definition
-| coordinate   |Sequence <{{number,options="noref,noital,linkmention"}}> [1..1]|
+| coordinate   |Sequence <{{Number,number,options="noref,noital,linkmention"}}> [1..1]|
 | dimension   |{{Integer,options="noref,noital,linkmention"}} [1..1] |
 |===
 

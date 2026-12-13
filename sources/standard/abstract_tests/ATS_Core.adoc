@@ -1,5 +1,17 @@
 === Conformance Class Core
 
+[[conf_core]]
+[conformance_class]
+====
+[%metadata]
+target:: http://www.opengis.net/spec/CityGML-1/3.0/req/req-class-core
+conformance-test:: /ats/core/classes
+conformance-test:: /ats/core/isorestrictions
+conformance-test:: /ats/core/boundaries
+conformance-test:: /ats/core/ade/use
+====
+
+
 include::Core/ATS_Core_Classes.adoc[]
 
 include::Core/ATS_Core_ISO.adoc[]

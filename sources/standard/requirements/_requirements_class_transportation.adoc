@@ -1,5 +1,12 @@
 [[rc_transportation]]
-[requirement,type="class",label="http://www.opengis.net/spec/CityGML-1/3.0/req/req-class-transportation",subject="Implementation Specification"]
+[requirement,type="class"]
 ====
-inherit:[<<rc_core,/req/req-class-core>>]
+[%metadata]
+identifier:: http://www.opengis.net/spec/CityGML-1/3.0/req/req-class-transportation
+subject:: Implementation Specification
+requirement:: /req/transportation/classes
+requirement:: /req/transportation/boundaries
+requirement:: /req/transportation/ade/use
+
+inherit:[http://www.opengis.net/spec/CityGML-1/3.0/req/req-class-core]
 ====

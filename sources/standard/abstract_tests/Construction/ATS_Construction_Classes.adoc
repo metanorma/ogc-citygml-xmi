@@ -1,6 +1,10 @@
 [[ats_construction_classes]]
-[abstract_test,label="/ats/construction/classes",subject='<<req_construction_classes,/req/construction/classes>>']
+[abstract_test]
 ====
+[%metadata]
+identifier:: /ats/construction/classes
+target:: /req/construction/classes
+
 [.component,class=test-purpose]
 --
 To validate that the Implementation Specification correctly implements the UML Classes defined in the Conceptual Model.

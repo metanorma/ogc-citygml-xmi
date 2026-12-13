@@ -1,7 +1,10 @@
 The use of extension capabilities by Generics elements is constrained by the following requirement:
 
 [[req_generics_ade_use]]
-[requirement,type="general",label="/req/generics/ade/use"]
+[requirement,type="general"]
 ====
+[%metadata]
+identifier:: /req/generics/ade/use
+
 ADE element and property extensions SHALL NOT be used unless conformance with the ADE Requirements Class can be demonstrated.
 ====

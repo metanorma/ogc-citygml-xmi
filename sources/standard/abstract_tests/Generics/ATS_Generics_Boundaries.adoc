@@ -1,6 +1,10 @@
 [[ats_generics_boundaries]]
-[abstract_test,label="/ats/generics/boundaries",subject='<<req_generics_boundaries,/req/generics/boundaries>>']
+[abstract_test]
 ====
+[%metadata]
+identifier:: /ats/generics/boundaries
+target:: /req/generics/boundaries
+
 [.component,class=test-purpose]
 --
 To validate that the Implementation Specification does not specify boundaries except as defined in the Conceptual Model.

@@ -1,6 +1,10 @@
 [[ats_core_boundaries]]
-[abstract_test,label="/ats/core/boundaries",subject='<<req_core_boundaries,/req/core/boundaries>>']
+[abstract_test]
 ====
+[%metadata]
+identifier:: /ats/core/boundaries
+target:: /req/core/boundaries
+
 [.component,class=test-purpose]
 --
 To validate that the Implementation Specification does not specify boundaries except as defined in the Conceptual Model.

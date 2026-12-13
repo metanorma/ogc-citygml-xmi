@@ -1,7 +1,10 @@
 The use of extension capabilities by Transportation elements is constrained by the following requirement:
 
 [[req_transportation_ade_use]]
-[requirement,type="general",label="/req/transportation/ade/use"]
+[requirement,type="general"]
 ====
+[%metadata]
+identifier:: /req/transportation/ade/use
+
 ADE element and property extensions SHALL NOT be used unless conformance with the ADE Requirements Class can be demonstrated.
 ====

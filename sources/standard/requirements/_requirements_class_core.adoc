@@ -1,6 +1,15 @@
 [[rc_core]]
-[requirement,type="class",label="http://www.opengis.net/spec/CityGML-1/3.0/req/req-class-core",subject="Implementation Specification"]
+[requirement,type="class"]
 ====
+[%metadata]
+identifier:: http://www.opengis.net/spec/CityGML-1/3.0/req/req-class-core
+subject:: Implementation Specification
+requirement:: /req/core/classes
+requirement:: /req/core/isorestrictions
+requirement:: /per/core/classes
+requirement:: /req/core/boundaries
+requirement:: /req/core/ade/use
+
 inherit:[<<iso19103>>]
 inherit:[<<iso19107>>]
 inherit:[<<iso19109>>]

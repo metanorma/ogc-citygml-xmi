@@ -1,6 +1,10 @@
 [[ats_appearance_ade_use]]
-[abstract_test,label="/ats/appearance/ade/use",subject='<<req_appearance_ade_use,/req/appearance/ade_use>>']
+[abstract_test]
 ====
+[%metadata]
+identifier:: /ats/appearance/ade/use
+target:: /req/appearance/ade/use
+
 [.component,class=test-purpose]
 --
 To validate that Application Data Extensions are not used unless conformance with the ADE Requirements Class can be demonstrated.

@@ -2,7 +2,7 @@
 [[conformance-section]]
 == Conformance
 
-This Standard defines a {{Conceptual Model}} which is independent of any encoding or formatting techniques. The {{Standardization Target,Standardization Targets}} for this Standard are:
+This Standard defines a {{conceptual model,Conceptual Model}} which is independent of any encoding or formatting techniques. The {{Standardization Target,Standardization Targets}} for this Standard are:
 
 . {{conceptual model,Conceptual Models}} (extended versions of this conceptual model)
 . {{Implementation Specification,Implementation Specifications}} (encodings of this conceptual model)

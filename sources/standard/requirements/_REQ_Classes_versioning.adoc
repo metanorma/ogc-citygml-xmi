@@ -1,8 +1,11 @@
 The following requirement defines the rules governing implementation of the CityGML Versioning Module as an Implementation Specification.
 
 [[req_versioning_classes]]
-[requirement,type="general",label="/req/versioning/classes"]
+[requirement,type="general"]
 ====
+[%metadata]
+identifier:: /req/versioning/classes
+
 For each UML class defined or referenced in the Versioning Package:
 
 [.component,class=part]

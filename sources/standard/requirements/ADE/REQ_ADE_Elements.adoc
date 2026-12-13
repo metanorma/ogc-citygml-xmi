@@ -1,6 +1,9 @@
 [[req_ade_elements]]
-[requirement,type="general",label="/req/ade/elements"]
+[requirement,type="general"]
 ====
+[%metadata]
+identifier:: /req/ade/elements
+
 ADEs typically extend CityGML by defining new Feature Types together with additional content such as Object Types, Data Types, Code Lists, and Enumerations.
 
 [.component,class=part]

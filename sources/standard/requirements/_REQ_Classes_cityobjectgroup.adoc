@@ -1,8 +1,11 @@
 The following requirement defines the rules governing implementation of the CityGML City Object Group Module as an Implementation Specification.
 
 [[req_cityobjectgroup_classes]]
-[requirement,type="general",label="/req/cityobjectgroup/classes"]
+[requirement,type="general"]
 ====
+[%metadata]
+identifier:: /req/cityobjectgroup/classes
+
 For each UML class defined or referenced in the CityObjectGroup Package:
 
 [.component,class=part]

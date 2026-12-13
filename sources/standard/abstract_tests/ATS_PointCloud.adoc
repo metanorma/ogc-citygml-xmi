@@ -1,5 +1,15 @@
 === Conformance Class PointCloud
 
+[[conf_pointcloud]]
+[conformance_class]
+====
+[%metadata]
+target:: http://www.opengis.net/spec/CityGML-1/3.0/req/req-class-pointcloud
+conformance-test:: /ats/pointcloud/classes
+conformance-test:: /ats/pointcloud/ade/use
+====
+
+
 include::PointCloud/ATS_PointCloud_Classes.adoc[]
 
 include::PointCloud/ATS_PointCloud_ADE_Use.adoc[]
