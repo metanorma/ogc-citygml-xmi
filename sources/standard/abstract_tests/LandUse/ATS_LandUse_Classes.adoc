@@ -25,7 +25,7 @@ Validate that the Implementation Specification contains a data element which rep
 
 [.component,class=step]
 --
-Validate that the data element has the same relationships with other elements as those defined for the UML class. Validate that those relationships have the same source, target, direction, roles, and multiplicies as those documented in the Conceptual Model.
+Validate that the data element has the same relationships with other elements as those defined for the UML class. Validate that those relationships have the same source, target, direction, roles, and multiplicities as those documented in the Conceptual Model.
 --
 
 [.component,class=step]
