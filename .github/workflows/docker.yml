@@ -32,12 +32,22 @@ jobs:
       - name: Setup Flavor
         uses: actions-mn/setup-flavors@main
         with:
-          extra-flavors: 
+          extra-flavors:
           github-packages-token: ${{ secrets.METANORMA_CI_PAT_TOKEN }}
           use-bundler: true
+
+      - name: Install bundle
+        run: bundle install --jobs 4
+        env:
+          BUNDLE_GEMFILE: ${{ github.workspace }}/Gemfile
+          RUBYOPT: ""
 
       - name: Metanorma generate site
         uses: actions-mn/build-and-publish@main
         with:
           agree-to-terms: true
           destination: artifact
+          use-bundler: true
+        env:
+          BUNDLE_GEMFILE: ${{ github.workspace }}/Gemfile
+          RUBYOPT: ""
