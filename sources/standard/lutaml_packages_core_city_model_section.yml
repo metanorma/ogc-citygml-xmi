@@ -5,3 +5,4 @@ packages:
         - CityObjectRelation
 section_depth: 3
 render_style: entity_list_class
+package_root_level: 2

@@ -20,3 +20,4 @@ packages:
   - "Tunnel"
 section_depth: 3
 render_style: entity_list
+package_root_level: 2
