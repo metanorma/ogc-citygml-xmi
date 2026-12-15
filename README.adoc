@@ -34,11 +34,14 @@ This repository uses `metanorma` to run these processes.
 If you have installed the build tools locally, and wish to run the
 locally-installed compilation tools, there is nothing further to set.
 
-If you don't want to deal with local dependencies, use the docker:
+If you don't want to deal with local dependencies, use the docker
+(`metanorma/mn` is the legacy image name; the current image is
+`metanorma/metanorma`):
 
 [source,sh]
 ----
-docker run -v "$(pwd)":/metanorma -w /metanorma -it metanorma/mn metanorma site generate
+docker run --rm -v "$(pwd)":/metanorma -w /metanorma metanorma/metanorma:latest \
+  metanorma site generate --output-dir site --agree-to-terms --continue-without-fonts
 ----
 
 
@@ -49,6 +52,22 @@ docker run -v "$(pwd)":/metanorma -w /metanorma -it metanorma/mn metanorma site 
 metanorma site generate
 ----
 
+
+== The CityGML model: canonical QEA and generated XMI
+
+`model/CityGML_3.0.qea` is the canonical Enterprise Architect model
+(EA 16 SQLite format, converted from the upstream
+`CityGML_3.0_Consolidated_Draft.eap`). The build consumes the XMI
+derivative `xmi-qea-export/citygml-3.0.xmi`, which is regenerated
+deterministically from the QEA with Sparx EA (CrossOver):
+
+[source,sh]
+----
+tools/export-xmi-from-qea.sh
+----
+
+Direct `.qea` consumption by `lutaml_uml_datamodel_description` is
+tracked upstream (metanorma/metanorma-plugin-lutaml#488).
 
 == Exporting the CityGML EA model to XMI with diagrams
 
