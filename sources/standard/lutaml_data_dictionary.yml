@@ -100,3 +100,4 @@ external_classes:
 section_depth: 3
 render_style: data_dictionary
 include_root: true
+package_root_level: 2

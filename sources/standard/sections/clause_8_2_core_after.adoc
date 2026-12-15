@@ -45,7 +45,7 @@ The City Model and City Object classes defined in the CityGML UML model are intr
 
 [[Core-city-model-class-table]]
 .City Model and City Object classes used in Core
-[lutaml_uml_datamodel_description,../../xmi-qea-export/citygml-3.0.xmi,lutaml_packages_core_city_object_section.yml]
+[lutaml_uml_datamodel_description,../../model/CityGML_3.0.qea,lutaml_packages_core_city_object_section.yml]
 -----
 -----
 
@@ -81,7 +81,7 @@ The Space Concept classes defined in the CityGML UML model are introduced in <<C
 
 [[Core-spatial-class-table]]
 .Space Classes used in Core
-[lutaml_uml_datamodel_description,../../xmi-qea-export/citygml-3.0.xmi,lutaml_packages_core_space_section.yml]
+[lutaml_uml_datamodel_description,../../model/CityGML_3.0.qea,lutaml_packages_core_space_section.yml]
 -----
 -----
 
@@ -122,7 +122,7 @@ re-uses that one geometry for all similar street lamp objects.
 
 [[Core-geometry-class-table]]
 .Geometry Classes used in Core
-[lutaml_uml_datamodel_description,../../xmi-qea-export/citygml-3.0.xmi,lutaml_packages_core_geometry_section.yml]
+[lutaml_uml_datamodel_description,../../model/CityGML_3.0.qea,lutaml_packages_core_geometry_section.yml]
 -----
 -----
 
@@ -152,7 +152,7 @@ classes can be found in the Data Dictionary in <<data-dictionary-section>>.
 
 [[Core-class-table]]
 .Additional Classes used in Core
-[lutaml_uml_datamodel_description,../../xmi-qea-export/citygml-3.0.xmi,lutaml_packages_core_city_model_section.yml]
+[lutaml_uml_datamodel_description,../../model/CityGML_3.0.qea,lutaml_packages_core_city_model_section.yml]
 -----
 -----
 

@@ -20,7 +20,7 @@ image::figures/CityGMLPackageDiagram.png[]
 A detailed discussion of the structuring of the UML model can be found in the
 link:http://docs.opengeospatial.org/DRAFTS/20-066.html#ug-model-structure-section[OGC CityGML 3.0 Users Guide].
 
-[lutaml_uml_datamodel_description,../../xmi-qea-export/citygml-3.0.xmi,lutaml_packages.yml]
+[lutaml_uml_datamodel_description,../../model/CityGML_3.0.qea,lutaml_packages.yml]
 ----
 [.include_block, index="1", position="before", base_path="requirements/requirements_class_"]
 ....
