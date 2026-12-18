@@ -118,7 +118,7 @@ GEM
       addressable (~> 2.8)
       base64 (~> 0.3)
     drb (2.3.0)
-    ea (0.6.196)
+    ea (0.6.197)
       benchmark (~> 0.5)
       leptris (~> 1.10.1)
       liquid (~> 5.14)
@@ -779,7 +779,7 @@ GEM
       lutaml (~> 0.12.0)
       thor
     logger (1.7.0)
-    lutaml (0.12.13)
+    lutaml (0.12.15)
       base64 (>= 0.1.1)
       bigdecimal
       canon
@@ -1325,16 +1325,16 @@ GEM
       bigdecimal (>= 3.0)
     paint (2.3.0)
     parallel (1.28.0)
-    parsanol (1.8.11.0)
+    parsanol (1.8.14.1)
       rb_sys (~> 0.9.39)
-    parsanol (1.8.11.0-aarch64-linux)
-    parsanol (1.8.11.0-aarch64-linux-musl)
-    parsanol (1.8.11.0-arm-linux)
-    parsanol (1.8.11.0-arm-linux-musl)
-    parsanol (1.8.11.0-arm64-darwin)
-    parsanol (1.8.11.0-x86_64-darwin)
-    parsanol (1.8.11.0-x86_64-linux)
-    parsanol (1.8.11.0-x86_64-linux-musl)
+    parsanol (1.8.14.1-aarch64-linux)
+    parsanol (1.8.14.1-aarch64-linux-musl)
+    parsanol (1.8.14.1-arm-linux)
+    parsanol (1.8.14.1-arm-linux-musl)
+    parsanol (1.8.14.1-arm64-darwin)
+    parsanol (1.8.14.1-x86_64-darwin)
+    parsanol (1.8.14.1-x86_64-linux)
+    parsanol (1.8.14.1-x86_64-linux-musl)
     parslet (2.0.0)
     pdfrb (0.8.13)
       benchmark (~> 0.4)
@@ -1835,7 +1835,7 @@ CHECKSUMS
   domain_name (0.7.20261117) sha256=13f6a6cc6190892a75041b606d90bfb358ecbd869c1099fdd57b83b11d79269e
   down (5.6.3) sha256=f8b348cbc4842bb4eec15c9a74188e2640672bd4520da45738ddf384a23aaf3c
   drb (2.3.0) sha256=f9565086a6f73af41499c3ccc051dc5211a8e085816eaae61802105cb42e6118
-  ea (0.6.196) sha256=473ff1705bd89263f8f19c33363ff6c8ca191d5ece0e9c1ff26b0bb4d106aae8
+  ea (0.6.197) sha256=1fb3aab96eaf2bf0a4ea436531db29b99a9c72c353491a7aa154a9efedef08e2
   ebnf (2.6.0) sha256=e746a316caa885cc45e243dc33efc194943956760bc9bc13948de1732fbcf63e
   emf (0.2.1) sha256=83e8334a5e50ebb60815bad142828f2dc17cf5c3285933eebcb6077116b9ea31
   emf (0.2.1-aarch64-linux-gnu) sha256=eb09ba5070d955528c2396d49769fb9c8d0194a4734570160a2c6725b3edd6ef
@@ -1970,7 +1970,7 @@ CHECKSUMS
   loc_marc (0.2.0) sha256=b2e85ffc45091493370836e98aa4cb3169a7ba8dbf08a2d8e5a3a66fa5a66d0c
   loc_mods (0.3.2) sha256=5ab42853090c726543947fb8b33e358c1c82f061608992551b978c7a3e982a54
   logger (1.7.0) sha256=196edec7cc44b66cfb40f9755ce11b392f21f7967696af15d274dde7edff0203
-  lutaml (0.12.13) sha256=31cf144ac8ab39e0b046e7e54ca6f3c785afcadd1f0af6ea0729f8bdcc1764b1
+  lutaml (0.12.15) sha256=f2c093881ba908ae3053ae766a1b16fe96499f7d28b874817c3a046d7d361701
   lutaml-graphviz (0.1.0) sha256=790188290e17a044f8d85abe5be2a8e51f34376e0dedbfbffae58c6f40f8f267
   lutaml-hal (0.2.10) sha256=cacffcad797810371175e2aacde0e7f5587ee3504d8c86576f568c74181fe2f3
   lutaml-jsonschema (0.1.32) sha256=e8942ec9bdc5f1ea4bbe6e05c302af4178093db37c9db26637487872af09a246
@@ -2056,15 +2056,15 @@ CHECKSUMS
   ox (2.14.30) sha256=c6f621ced5212111a84439c8c2ab3926d908d4789d8bfa74bbec2f1beac745c5
   paint (2.3.0) sha256=327d623e4038619d5bd99ae5db07973859cd78400c7f0329eea283cef8e83be5
   parallel (1.28.0) sha256=33e6de1484baf2524792d178b0913fc8eb94c628d6cfe45599ad4458c638c970
-  parsanol (1.8.11.0) sha256=6bab957f33257b2e9642f6578fae5c5a6aa0848a72b0ab2378f9e15c25059cda
-  parsanol (1.8.11.0-aarch64-linux) sha256=3d8c4486e4c213abd5bacb9a3130408de6c2815d0b6c5a107e77338752a22477
-  parsanol (1.8.11.0-aarch64-linux-musl) sha256=c8fca04fa559c99e261646185defb404dfd946784ff6c25978a1145f1b88afc2
-  parsanol (1.8.11.0-arm-linux) sha256=1c3009a4a965c1daad10aea689b0f1bb58875d2b1b8420ec10f7628010059255
-  parsanol (1.8.11.0-arm-linux-musl) sha256=df0873255e8c48aaf3ab81d68447d8139534d13a273d17d7956e0dd811174f88
-  parsanol (1.8.11.0-arm64-darwin) sha256=8c69567e311a441aa5aff488b0de93d35ef079d7d033aa0f1c899bf82c76d24a
-  parsanol (1.8.11.0-x86_64-darwin) sha256=b151bc8f12a2cf18c27e22cb38731a7b07aba0eba2b91e74b250cd7bb4b4a675
-  parsanol (1.8.11.0-x86_64-linux) sha256=6304ef99480b2925c21b9ec0afda1a30dd8a5a083630d891f6b1ad3bc043c396
-  parsanol (1.8.11.0-x86_64-linux-musl) sha256=2c9391bd2958e60e99204ff33e8b67dcfb76f717d5ba8e662f3466f83af35886
+  parsanol (1.8.14.1) sha256=011530d485f3b497da60298c05679acb9dcc0ea42da77b592c47bcdc8008aeb6
+  parsanol (1.8.14.1-aarch64-linux) sha256=c60c249baf7f3437e223d1ba84188ed9a8e13c73cc503ec9225a5165d8c85de7
+  parsanol (1.8.14.1-aarch64-linux-musl) sha256=10d8292fb3d4f5ea3285f3153da969fcbb1b612a6a0ec18e1db8fdd269d4beb6
+  parsanol (1.8.14.1-arm-linux) sha256=91b92a3c403a0a4e3ba36cd083f94222ec3aee99d596cb841f9535d083f59751
+  parsanol (1.8.14.1-arm-linux-musl) sha256=93f113d873dd77fffaa9828e9f908f2d9a0d98ff7e437f42c6e885856e15d83b
+  parsanol (1.8.14.1-arm64-darwin) sha256=f8c6ed03a5645802be6a2c83c45d4613b062caa83f46242f07dc8f760e7b6411
+  parsanol (1.8.14.1-x86_64-darwin) sha256=8d29d82a8345a50638898718c6de06915739926b4c2d2e83d0148b34845d5bec
+  parsanol (1.8.14.1-x86_64-linux) sha256=ba9d3d1fb3f72132df57b2013027839c6b73f5f345db881ed1ce4f991ed27533
+  parsanol (1.8.14.1-x86_64-linux-musl) sha256=7313aa4f91ef4f32f7145558aaa5b52c806f6280ad58c1fe46d040cc100ce0d7
   parslet (2.0.0) sha256=d45130695d39b43d7e6a91f4d2ec66b388a8d822bae38de9b4de9a5fbde1f606
   pdfrb (0.8.13) sha256=88243389a22b82d706f6e047876235d7e8f7f572cddcf9f91ca613a6f787db49
   plane1converter (0.0.1) sha256=86c5dd19ba46c013c0e1780499657702a21d75e05611275714db2dc3773703a9
